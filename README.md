@@ -67,3 +67,6 @@ L'application calcule l'Indice de Cohérence (CI) via la valeur propre maximale 
 - `src/components/` : Composants UI modulaires (Setup, Matrices, Résultats).
 - `src/types/` : Définitions TypeScript pour la sécurité du code.
 - `src/constants/` : Table RI de Saaty.
+
+## Lien de deploiement Vercel
+https://ahp-tp-project.vercel.app/
